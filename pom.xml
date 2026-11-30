@@ -277,7 +277,7 @@
         <karaf-specs.tesb.version>4.4.6.20261014</karaf-specs.tesb.version>
         <karaf-framework.tesb.version>4.4.6.20261115</karaf-framework.tesb.version>
         <karaf-standard.tesb.version>4.4.6.20261115</karaf-standard.tesb.version>
-        <karaf-spring.tesb.version>4.4.6.20261115</karaf-spring.tesb.version>
+        <karaf-spring.tesb.version>4.4.6.20261116</karaf-spring.tesb.version>
         <kotlin.tesb.version>2.2.20</kotlin.tesb.version>
         <kotlin-stdlib-common.tesb.version>1.9.10</kotlin-stdlib-common.tesb.version>
         <kudu.tesb.version>1.19.0.tesb5</kudu.tesb.version>
