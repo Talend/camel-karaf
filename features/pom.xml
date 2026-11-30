@@ -94,7 +94,7 @@
                 <configuration>
                     <descriptors>
                         <descriptor>file:${project.build.directory}/feature/camel-features.xml</descriptor>
-                        <descriptor>mvn:org.apache.karaf.features/specs/${karaf-framework.tesb.version}/xml/features</descriptor>
+                        <descriptor>mvn:org.apache.karaf.features/specs/${karaf-specs.tesb.version}/xml/features</descriptor>
                         <descriptor>mvn:org.apache.karaf.features/standard/${karaf-standard.tesb.version}/xml/features</descriptor>
                         <descriptor>mvn:org.apache.karaf.features/spring/${karaf-spring.tesb.version}/xml/features</descriptor>
                         <descriptor>mvn:org.apache.karaf.features/framework/${karaf-framework.tesb.version}/xml/features</descriptor>
