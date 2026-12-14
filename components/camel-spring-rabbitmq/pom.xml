@@ -62,7 +62,7 @@
         <dependency>
             <groupId>org.apache.camel</groupId>
             <artifactId>camel-spring-rabbitmq</artifactId>
-            <version>${camel-spring-rabbitmq.tesb.version}</version>
+            <version>${camel-spring-rabbitmq-core.tesb.version}</version>
             <exclusions>
                 <exclusion>
                     <groupId>org.apache.camel</groupId>
