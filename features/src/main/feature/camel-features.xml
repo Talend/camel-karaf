@@ -399,7 +399,7 @@
         <feature version='${camel-osgi-version-range}'>camel-servlet</feature>
         <!-- Wrap protocol used to work around the wrong version range used for the servlet API [2.5,4)  -->
         <bundle dependency="true">wrap:mvn:org.atmosphere/atmosphere-runtime/${atmosphere.tesb.version}$overwrite=merge&amp;Import-Package=jakarta.servlet;version:="[6,7)",*;resolution:=optional</bundle>
-        <bundle>mvn:org.apache.camel.karaf/camel-atmosphere-websocket/${upstream.version}</bundle>
+        <bundle>mvn:org.apache.camel.karaf/camel-atmosphere-websocket/${camel-atmosphere-websocket.tesb.version}</bundle>
     </feature>
     <feature name='camel-atom' version='${upstream.version}' start-level='50'>
         <feature version='${camel-osgi-version-range}'>camel-core</feature>
